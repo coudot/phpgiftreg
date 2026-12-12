@@ -44,6 +44,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 			<div class="col-12">
 				<div class="card p-3">
 					<h1>{$messages.tpl.shoplist.heading}</h1>
+					<div class="table-responsive">
 					<table class="table table-bordered table-striped">
 						<thead>
 							<tr>
@@ -66,6 +67,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 							{/foreach}
 						</tbody>
 					</table>
+					</div>
 					<h5>{$messages.tpl.shoplist.summary|replace:'%s':$itemcount|replace:'%s':$totalprice}</h5>
 				</div>
 			</div>

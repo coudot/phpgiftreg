@@ -71,6 +71,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 			<div class="col-12">
 				<div class="card p-3">
 					<h3>{$messages.tpl.ranks.heading}</h3>
+					<div class="table-responsive">
 					<table class="table table-bordered table-striped">
 						<thead>
 							<tr>
@@ -95,6 +96,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 							{/foreach}
 						</tbody>
 					</table>
+					</div>
 					<h5><a href="ranks.php#rankform">{$messages.tpl.ranks.add_link}</a></h5>
 				</div>
 			</div>

@@ -33,6 +33,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 			<div class="col-12">
 				<div class="card p-3">
 					<p style="text-align: center">{$messages.tpl.mylist.wish_list|replace:'%s':$fullname|replace:'%s':$today|escape:'htmlall'}</p>
+					<div class="table-responsive">
 					<table class="table table-bordered table-striped">
 						<thead>
 							<tr>
@@ -63,6 +64,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 							{/foreach}
 						</tbody>
 					</table>
+					</div>
 				</div>
 			</div>
 		</div>
