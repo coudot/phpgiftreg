@@ -86,6 +86,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 	<div class="row">
 		<div class="col-12">
 			<div class="card p-3">
+		<div class="table-responsive">
 		<table class="table table-bordered table-striped">
 			<thead>
 			<tr>
@@ -211,6 +212,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 			{/foreach}
 			</tbody>
 		</table>
+		</div>
 	</div>
 	</div>
 	</div>

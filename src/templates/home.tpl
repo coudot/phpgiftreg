@@ -89,6 +89,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 		<div class="border-bottom mb-4">
 			<h1>{$messages.tpl.home.my_items}</h1>
 		</div>
+		<div class="table-responsive">
 		<table class="table table-bordered table-striped">
 			<thead>
 				<tr>
@@ -126,6 +127,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 				{/foreach}
 			</tbody>
 		</table>
+		</div>
 		{if $myitems_count > $opt.items_per_page}
 			<nav aria-label="Pagination">
 				<ul class="pagination">
@@ -149,6 +151,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 			<div class="col-md-6">
 				<div class="card p-3">
 				<h3>{$messages.tpl.home.shopping_for}</h3>
+		<div class="table-responsive">
 		<table class="table table-bordered table-striped">
 			<thead>
 				<tr>
@@ -184,11 +187,13 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 				{/foreach}
 			</tbody>
 		</table>
+		</div>
 			</div>
 			</div>
 			<div class="col-md-6">
 				<div class="card p-3">
 				<h3>{$messages.tpl.home.not_shopping_for}</h3>
+					<div class="table-responsive">
 					<table class="table table-bordered table-striped"> 
 						<thead>
 						<tr>
@@ -217,6 +222,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 						{/foreach}
 						</tbody>
 					</table>
+					</div>
 				</div>
 			</div>
 		</div>
@@ -226,6 +232,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 			<div class="col-md-6">
 				<div class="card p-3">
 				<h3>{$messages.tpl.home.messages}</h3>
+				<div class="table-responsive">
 				<table class="table table-bordered table-striped">
 					<thead>
 						<tr>
@@ -248,12 +255,14 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 						{/foreach}
 					</tbody>
 					</table>
+				</div>
 					<h5><a href="message.php">{$messages.tpl.home.send_message}</a></h5>
 					</div>
 				</div>
 				<div class="col-md-6">
 					<div class="card p-3">
 					<h3>{$messages.tpl.home.upcoming_events|replace:'%s':$opt.event_threshold}</h3>
+					<div class="table-responsive">
 					<table class="table table-bordered table-striped">
 						<thead>
 						<tr>
@@ -287,6 +296,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 						</tbody>
 					</table>
 					</div>
+					</div>
 				</div>
 			</div>
 			{if $opt.shop_requires_approval || ($isadmin && $opt.newuser_requires_approval)}
@@ -295,6 +305,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 						<div class="col-md-6">
 							<div class="card p-3">
 								<h3>{$messages.tpl.home.people_want_shop}</h3>
+								<div class="table-responsive">
 								<table class="table table-bordered table-striped">
 									<thead>
 										<tr>	
@@ -314,6 +325,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 										{/foreach}
 									</tbody>
 								</table>
+								</div>
 							</div>
 						</div>
 					{/if}
@@ -321,6 +333,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 						<div class="col-md-6">
 							<div class="card p-3">
 								<h3>{$messages.tpl.home.people_waiting}</h3>
+								<div class="table-responsive">
 								<table class="table table-bordered table-striped">
 									<thead>
 										<tr>
@@ -342,6 +355,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
 										{/foreach}
 									</tbody>
 								</table>
+								</div>
 							</div>
 						</div>
 					{/if}
